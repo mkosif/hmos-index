@@ -1,0 +1,5 @@
+node_modules/
+*.log
+repos.json
+repo_list.txt
+.DS_Store

@@ -117,8 +117,8 @@ Here you can find links to all shared projects for HarmonyOS wearable developmen
 | Move Beat | [https://github.com/Explore-In-HMOS-Wearable/move-beat](https://github.com/Explore-In-HMOS-Wearable/move-beat) |
 | Move Tracker | [https://github.com/Explore-In-HMOS-Wearable/move-tracker](https://github.com/Explore-In-HMOS-Wearable/move-tracker) |
 | Mr Bulb | [https://github.com/Explore-In-HMOS-Wearable/mr-bulb](https://github.com/Explore-In-HMOS-Wearable/mr-bulb) |
-| Music Player Based Gesture | [https://github.com/Explore-In-HMOS-Wearable/music-player-based-gesture](https://github.com/Explore-In-HMOS-Wearable/music-player-based-gesture) |
 | Music Player | [https://github.com/Explore-In-HMOS-Wearable/music-player](https://github.com/Explore-In-HMOS-Wearable/music-player) |
+| Music Player Based Gesture | [https://github.com/Explore-In-HMOS-Wearable/music-player-based-gesture](https://github.com/Explore-In-HMOS-Wearable/music-player-based-gesture) |
 | Ndk Opengl | [https://github.com/Explore-In-HMOS-Wearable/ndk-opengl](https://github.com/Explore-In-HMOS-Wearable/ndk-opengl) |
 | Near My Contacts | [https://github.com/Explore-In-HMOS-Wearable/near-my-contacts](https://github.com/Explore-In-HMOS-Wearable/near-my-contacts) |
 | Nearby Eats | [https://github.com/Explore-In-HMOS-Wearable/nearby-eats](https://github.com/Explore-In-HMOS-Wearable/nearby-eats) |
