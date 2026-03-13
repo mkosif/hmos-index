@@ -1,0 +1,16 @@
+{
+  "name": "hmos-index",
+  "version": "1.0.0",
+  "description": "Index for HarmonyOS wearable projects",
+  "main": "scripts/generate-index.js",
+  "scripts": {
+    "update": "node scripts/generate-index.js"
+  },
+  "keywords": [
+    "harmonyos",
+    "wearable",
+    "index"
+  ],
+  "author": "",
+  "license": "MIT"
+}
